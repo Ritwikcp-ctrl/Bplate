@@ -1,0 +1,51 @@
+{
+  "name": "bplate-kit",
+  "version": "0.1.0",
+  "description": "Reusable, drop-in environment contract for autonomous AI coding agents.",
+  "type": "module",
+  "bin": {
+    "bplate-kit": "./bin/bplate-kit.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "src/",
+    "kit/",
+    "tsconfig.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "ai-agents",
+    "coding-agents",
+    "claude-code",
+    "cursor",
+    "copilot",
+    "linting",
+    "ci",
+    "boilerplate",
+    "template",
+    "bplate-kit",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.7.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<user>/bplate-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/<user>/bplate-kit/issues"
+  },
+  "homepage": "https://github.com/<user>/bplate-kit#readme"
+}
